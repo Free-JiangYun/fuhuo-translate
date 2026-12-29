@@ -1,5 +1,7 @@
 # FuHuo Translate
 
+[Try the batching demo](https://free-jiangyun.github.io/fuhuo-mail/#translate) · Grok chat suggested a 77-character pair under a 70-character limit. I turned that mismatch into a regression test.
+
 A Chromium extension for reading a page in two languages. It uses a model endpoint chosen by the reader and places translations alongside the original paragraphs. The reader can switch back without reloading the page.
 
 [![Replay of the bilingual reading view with two English paragraphs and the corresponding Chinese text.](preview.png)](demo.mp4)
