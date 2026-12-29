@@ -1,0 +1,218 @@
+{
+  "version": "1.0.46",
+  "fixture": "Synthetic paragraphs and fixed translations. Indices start at zero.",
+  "texts": [
+    "High-speed rail links major cities.",
+    "Trains reach 350 km/h on dedicated tracks.",
+    "Stations feature digital displays.",
+    "Tickets are sold online and at counters.",
+    "Passengers must pass security checks.",
+    "Punctual service is the network goal."
+  ],
+  "originalProposal": {
+    "maxChars": 70,
+    "maxBlocks": 2,
+    "groups": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ]
+    ]
+  },
+  "tests": [
+    {
+      "maxChars": 70,
+      "maxBlocks": 2,
+      "expected": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "actual": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "sizes": [
+        35,
+        42,
+        34,
+        40,
+        37,
+        37
+      ],
+      "middleContext": {
+        "before": [
+          "High-speed rail links major cities."
+        ],
+        "after": [
+          "Stations feature digital displays."
+        ]
+      }
+    },
+    {
+      "maxChars": 77,
+      "maxBlocks": 6,
+      "expected": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "actual": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "sizes": [
+        77,
+        74,
+        74
+      ],
+      "middleContext": {
+        "before": [
+          "High-speed rail links major cities.",
+          "Trains reach 350 km/h on dedicated tracks."
+        ],
+        "after": [
+          "Passengers must pass security checks."
+        ]
+      }
+    },
+    {
+      "maxChars": 200,
+      "maxBlocks": 2,
+      "expected": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "actual": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "sizes": [
+        77,
+        74,
+        74
+      ],
+      "middleContext": {
+        "before": [
+          "High-speed rail links major cities.",
+          "Trains reach 350 km/h on dedicated tracks."
+        ],
+        "after": [
+          "Passengers must pass security checks."
+        ]
+      }
+    }
+  ],
+  "rendered": [
+    {
+      "text": "高铁连接主要城市。",
+      "lang": "zh-CN",
+      "cls": "cl-tr cl-style-callout"
+    },
+    {
+      "text": "列车在专用轨道上以每小时 350 公里的速度行驶。",
+      "lang": "zh-CN",
+      "cls": "cl-tr cl-style-callout"
+    },
+    {
+      "text": "车站配备数字显示屏。",
+      "lang": "zh-CN",
+      "cls": "cl-tr cl-style-callout"
+    },
+    {
+      "text": "车票可在网上或柜台购买。",
+      "lang": "zh-CN",
+      "cls": "cl-tr cl-style-callout"
+    },
+    {
+      "text": "乘客必须通过安检。",
+      "lang": "zh-CN",
+      "cls": "cl-tr cl-style-callout"
+    },
+    {
+      "text": "这条铁路力求让每趟列车都准点运行。",
+      "lang": "zh-CN",
+      "cls": "cl-tr cl-style-callout"
+    }
+  ],
+  "sameNodesAfterRestore": true,
+  "translationsRemoved": true
+}
