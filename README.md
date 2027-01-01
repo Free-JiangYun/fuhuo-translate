@@ -8,13 +8,13 @@ A Chromium extension for reading a page in two languages. It uses a model endpoi
 
 [Watch the 20-second demo](demo.mp4) · [Download the interactive replay](replay.html) · [Inspect the cases](cases.json)
 
-The screenshot and video show a test replay. For the interactive version, save `replay.html` with GitHub’s **Download raw file** button. Open it locally, switch the batch limit from **70** to **77**, then select **Restore original**.
+The preview and 20-second video show the v1.0.46 test replay. I reran the same six paragraphs with **v1.0.49**. The batch boundaries and restored page matched the earlier run. To explore the v1.0.49 results, save `replay.html` with GitHub’s **Download raw file** button. Open it locally, switch the batch limit from **70** to **77**, then select **Restore original**.
 
 ## The pair that was seven characters too long
 
 I asked Grok to create six railway paragraphs and predict how to pack them into requests. Its first answer suggested three pairs under a 70-character limit. I measured the strings. The first pair used **35 + 42 = 77** characters. The next two pairs needed 74 each.
 
-I sent the measured lengths back to Grok, then checked its revised predictions against the extension’s batching function. These are the results for v1.0.46, before any further scheduling of requests.
+I sent the measured lengths back to Grok, then checked its revised predictions against the extension’s batching function. The table shows how v1.0.49 groups the paragraphs before the extension schedules any requests.
 
 | Character limit | Paragraph limit | Characters in each batch | What decided the boundary |
 | ---: | ---: | --- | --- |
